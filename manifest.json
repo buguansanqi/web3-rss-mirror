@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T19:33:28Z",
+  "updated_at": "2026-11-29T01:53:21Z",
   "total": 224,
-  "ok": 154,
+  "ok": 162,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1272,8 +1272,8 @@
       "title": "STASIS Blog - Medium",
       "url": "https://medium.com/feed/stasis-blog",
       "filename": "STASIS_Blog_-_Medium_4fc28889",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
@@ -1320,56 +1320,56 @@
       "title": "Spatium Blog - Medium",
       "url": "https://medium.com/feed/spatium-blog",
       "filename": "Spatium_Blog_-_Medium_0f94e1f7",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Stakenet - Medium",
       "url": "https://medium.com/feed/stakenet",
       "filename": "Stakenet_-_Medium_b497a576",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "StarkWare on Medium",
       "url": "https://medium.com/feed/@StarkWare",
       "filename": "StarkWare_on_Medium_84b36711",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "SubQuery Network on Medium",
       "url": "https://medium.com/feed/@subquery",
       "filename": "SubQuery_Network_on_Medium_da59a7b3",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Sui by Mysten Labs",
       "url": "https://medium.com/feed/mysten-labs",
       "filename": "Sui_by_Mysten_Labs_bf9d22d1",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Superfluid on Medium",
       "url": "https://medium.com/feed/@superfluid_HQ",
       "filename": "Superfluid_on_Medium_6e44ed6a",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Sushi - Medium",
       "url": "https://medium.com/feed/sushiswap-org",
       "filename": "Sushi_-_Medium_71b2816a",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
