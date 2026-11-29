@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T01:53:21Z",
+  "updated_at": "2026-11-29T11:30:51Z",
   "total": 224,
-  "ok": 162,
+  "ok": 169,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1400,48 +1400,48 @@
       "title": "Taxa Network - Medium",
       "url": "https://medium.com/feed/taxanetwork",
       "filename": "Taxa_Network_-_Medium_04389312",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Tellor Core on Medium",
       "url": "https://medium.com/feed/@tellor",
       "filename": "Tellor_Core_on_Medium_aa00bea0",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Thales on Medium",
       "url": "https://medium.com/feed/@thalesmarket",
       "filename": "Thales_on_Medium_ecbfcdd4",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "The Celo Blog - Medium",
       "url": "https://medium.com/feed/celoorg",
       "filename": "The_Celo_Blog_-_Medium_d54f2ff0",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "The Ethereum Name Service - Medium",
       "url": "https://medium.com/feed/the-ethereum-name-service",
       "filename": "The_Ethereum_Name_Service_-_Medium_438452db",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "The Index Coop - Medium",
       "url": "https://medium.com/feed/indexcoop",
       "filename": "The_Index_Coop_-_Medium_e1ae677b",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
@@ -1688,8 +1688,8 @@
       "title": "tempus - Medium",
       "url": "https://medium.com/feed/tempusfinance",
       "filename": "tempus_-_Medium_e70adba3",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
