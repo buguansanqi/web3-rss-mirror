@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T11:30:51Z",
+  "updated_at": "2026-11-29T19:56:26Z",
   "total": 224,
-  "ok": 169,
+  "ok": 176,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1392,8 +1392,8 @@
       "title": "THORChain - Medium",
       "url": "https://medium.com/feed/thorchain",
       "filename": "THORChain_-_Medium_d7a1f3c4",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
@@ -1448,48 +1448,48 @@
       "title": "The LAO on Medium",
       "url": "https://medium.com/feed/@thelaoofficial",
       "filename": "The_LAO_on_Medium_fcf0c99e",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "The Sandbox - Medium",
       "url": "https://medium.com/feed/sandbox-game",
       "filename": "The_Sandbox_-_Medium_2dac2c9c",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Theta Network - Medium",
       "url": "https://medium.com/feed/theta-network",
       "filename": "Theta_Network_-_Medium_4eda6687",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Tornado Cash on Medium",
       "url": "https://medium.com/feed/@tornado-cash",
       "filename": "Tornado_Cash_on_Medium_2ace7c71",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Trustless Fund - Medium",
       "url": "https://medium.com/feed/trustless-fund",
       "filename": "Trustless_Fund_-_Medium_ff78c591",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "UMA Project - Medium",
       "url": "https://medium.com/feed/uma-project",
       "filename": "UMA_Project_-_Medium_525a2fbd",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
