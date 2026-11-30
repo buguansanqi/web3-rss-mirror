@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T02:27:47Z",
+  "updated_at": "2026-11-30T12:56:43Z",
   "total": 224,
-  "ok": 183,
+  "ok": 186,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1568,16 +1568,16 @@
       "title": "WalletConnect - Medium",
       "url": "https://medium.com/feed/walletconnect",
       "filename": "WalletConnect_-_Medium_e50f672c",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Web3Auth - Medium",
       "url": "https://medium.com/feed/toruslabs",
       "filename": "Web3Auth_-_Medium_ae94ecb8",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
@@ -1592,8 +1592,8 @@
       "title": "Wyre on Medium",
       "url": "https://medium.com/feed/@wyre",
       "filename": "Wyre_on_Medium_ab2943af",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
