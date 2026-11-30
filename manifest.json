@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T19:56:26Z",
+  "updated_at": "2026-11-30T02:27:47Z",
   "total": 224,
-  "ok": 176,
+  "ok": 183,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1496,56 +1496,56 @@
       "title": "UniLogin - Medium",
       "url": "https://medium.com/feed/universal-ethereum",
       "filename": "UniLogin_-_Medium_3e8131fb",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Unitradeappnews on Medium",
       "url": "https://medium.com/feed/@unitradeapp",
       "filename": "Unitradeappnews_on_Medium_e58ed33c",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Universal Protocol - Medium",
       "url": "https://medium.com/feed/universalprotocol",
       "filename": "Universal_Protocol_-_Medium_1e6fa565",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "UpshotHQ - Medium",
       "url": "https://medium.com/feed/upshothq",
       "filename": "UpshotHQ_-_Medium_3e8434cf",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Vega Protocol - Medium",
       "url": "https://medium.com/feed/vegaprotocol",
       "filename": "Vega_Protocol_-_Medium_1c7a7185",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Vertalo on Medium",
       "url": "https://medium.com/feed/@Vertalo",
       "filename": "Vertalo_on_Medium_45b2abd8",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
       "title": "Vesper Finance - Medium",
       "url": "https://medium.com/feed/vesperfinance",
       "filename": "Vesper_Finance_-_Medium_43eb3565",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "01. Project Updates",
