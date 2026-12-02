@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T05:32:23Z",
+  "updated_at": "2026-12-02T01:11:23Z",
   "total": 224,
-  "ok": 190,
+  "ok": 192,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1712,16 +1712,16 @@
       "title": "Collider Ventures - Medium",
       "url": "https://medium.com/feed/colliderventures",
       "filename": "Collider_Ventures_-_Medium_dfb153ba",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
       "title": "Crypto Punks - Medium",
       "url": "https://medium.com/feed/crypto-punks",
       "filename": "Crypto_Punks_-_Medium_0e9c7a44",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
