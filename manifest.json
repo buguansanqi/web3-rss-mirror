@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T01:11:23Z",
+  "updated_at": "2026-12-03T01:37:01Z",
   "total": 224,
-  "ok": 192,
+  "ok": 195,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1728,24 +1728,24 @@
       "title": "Dragonfly Research - Medium",
       "url": "https://medium.com/feed/dragonfly-research",
       "filename": "Dragonfly_Research_-_Medium_4c27359a",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
       "title": "Electric Capital - Medium",
       "url": "https://medium.com/feed/electric-capital",
       "filename": "Electric_Capital_-_Medium_43ddf0ea",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
       "title": "Fabric Ventures - Medium",
       "url": "https://medium.com/feed/fabric-ventures",
       "filename": "Fabric_Ventures_-_Medium_346df25e",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
