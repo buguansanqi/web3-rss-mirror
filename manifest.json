@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T14:18:57Z",
+  "updated_at": "2026-12-04T22:19:32Z",
   "total": 224,
-  "ok": 199,
+  "ok": 201,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1784,16 +1784,16 @@
       "title": "Stories by Polynya on Medium",
       "url": "https://medium.com/feed/@polynya",
       "filename": "Stories_by_Polynya_on_Medium_109eb624",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
       "title": "Taipei Ethereum Meetup - Medium",
       "url": "https://medium.com/feed/taipei-ethereum-meetup",
       "filename": "Taipei_Ethereum_Meetup_-_Medium_1600c301",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     }
   ]
 }
