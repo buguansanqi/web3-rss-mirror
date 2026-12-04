@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T03:54:04Z",
+  "updated_at": "2026-12-04T14:18:57Z",
   "total": 224,
-  "ok": 197,
+  "ok": 199,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1768,16 +1768,16 @@
       "title": "Stories by Foresight Ventures 中文 on Medium",
       "url": "https://medium.com/feed/@foresightventures-zh",
       "filename": "Stories_by_Foresight_Ventures_中文_on_Medium_b217fd85",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
       "title": "Stories by Pantera Capital on Medium",
       "url": "https://medium.com/feed/@PanteraCapital",
       "filename": "Stories_by_Pantera_Capital_on_Medium_2341f9bd",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
