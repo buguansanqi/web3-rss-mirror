@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T01:37:01Z",
+  "updated_at": "2026-12-04T03:54:04Z",
   "total": 224,
-  "ok": 195,
+  "ok": 197,
   "feeds": [
     {
       "category": "01. Project Updates",
@@ -1752,16 +1752,16 @@
       "title": "Gauntlet - Medium",
       "url": "https://medium.com/feed/gauntlet-networks",
       "filename": "Gauntlet_-_Medium_6bea6c03",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
       "title": "Stories by Bixin Ventures on Medium",
       "url": "https://bixinventures.medium.com/feed",
       "filename": "Stories_by_Bixin_Ventures_on_Medium_f06dc869",
-      "ok": false,
-      "error": "HTTP 429 (重试仍限流)"
+      "ok": true,
+      "error": ""
     },
     {
       "category": "05. Research/VC",
